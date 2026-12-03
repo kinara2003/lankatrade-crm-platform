@@ -1,0 +1,19 @@
+{
+  "name": "lankatrade-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LankaTrade Solutions — AI-Assisted CRM & Business Operations Management Platform",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "build": "npm --workspace=backend run build && npm --workspace=frontend run build",
+    "test:backend": "npm --workspace=backend run test",
+    "prisma:migrate": "npm --workspace=backend run prisma:migrate",
+    "prisma:seed": "npm --workspace=backend run prisma:seed",
+    "prisma:studio": "npm --workspace=backend run prisma:studio"
+  }
+}

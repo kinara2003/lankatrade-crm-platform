@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+backend/.env
+frontend/.env
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Build outputs & TypeScript cache
+dist/
+build/
+backend/dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+frontend/playwright-report/
+test-results/
+frontend/test-results/
+
+# Logs, OS & IDE temporary files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
